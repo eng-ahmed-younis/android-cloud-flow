@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "620500584626",
+    "project_id": "cloudflow-ai",
+    "storage_bucket": "cloudflow-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620500584626:android:cb101a3d80e719f2a2e1ab",
+        "android_client_info": {
+          "package_name": "com.android.cloudflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCR8ET-IfBE9nQl6Rfgb7Oc9hqKzof4gjM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
